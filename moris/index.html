@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FEUR MORIS Website</title>
+
+<style>
+  /* Import Google Font for heading */
+  @import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+  /* Base reset and body styles */
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0c0c0c url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+    color: #fff;
+  }
+
+  /* Header with background image and overlay - unchanged as requested */
+  header {
+    position: relative;
+    height: 50vh; /* Full viewport height */
+    background-image: url('header11.png'); /* Replace with your image URL or local path */
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    color: white;
+  }
+
+  /* Dark overlay for better logo visibility */
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* 60% opacity black */
+    z-index: 1;
+  }
+
+  /* Navigation panel immediately below header */
+  nav {
+    background-color: #000000; /* Black */
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 2rem;
+  }
+
+  nav ul li a {
+    color: #d4af37; /* Gold */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    font-family: 'Poppins', sans-serif;
+    transition: color 0.3s ease;
+  }
+
+  nav ul li a:hover,
+  nav ul li a:focus {
+    color: #f0d974; /* lighter gold on hover */
+    outline: none;
+  }
+
+  /* Optional: Smooth scroll behavior for anchors */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Responsive Navigation for small screens */
+  @media (max-width: 600px) {
+    nav ul {
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    nav ul li a {
+      font-size: 1rem;
+    }
+  }
+
+  /* --- HELLO TAMARAWS Section --- */
+  .hello-tamaraws {
+    position: relative;
+    background: transparent; /* already body has starry background */
+    padding: 60px 40px 80px;
+    min-height: 450px;
+    max-width: 960px;
+    margin: 3rem auto 6rem;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 12px;
+    overflow: visible;
+    color: white;
+    box-shadow: 0 0 38px 4px rgba(255, 255, 255, 0.1);
+  }
+
+  .hello-tamaraws .container {
+    position: relative;
+    max-width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: flex-start;
+    justify-content: space-between;
+    color: white;
+  }
+
+  /* Text block on left */
+  .hello-tamaraws .text-block {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+
+  /* Handwritten-style heading */
+  .hello-tamaraws h2 {
+    font-family: 'Shadows Into Light', cursive;
+    font-size: 3rem;
+    margin-bottom: 0.4rem;
+    color: #d4af37; /* gold accent */
+  }
+
+  .hello-tamaraws .intro {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    color: #ccc;
+  }
+
+  /* Photos container on right, side by side */
+  .hello-tamaraws .photos-row {
+    flex: 1 1 50%;
+    max-width: 50%;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: flex-end;
+  }
+
+  /* Polaroid style photos */
+  .hello-tamaraws .photo {
+    background: white;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    width: 47%;
+    max-width: 280px;
+    max-height: 300px;
+  }
+
+  .hello-tamaraws .photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    filter: brightness(0.9);
+    object-fit: cover;
+    transform: none !important;
+  }
+
+  /* Quote below photos */
+  .hello-tamaraws .quote {
+    margin-top: 1rem;
+    max-width: 100%;
+    font-style: italic;
+    font-size: 1rem;
+    color: #ddd;
+    line-height: 1.5;
+    text-align: right;
+  }
+
+
+  /* Responsive */
+  @media (max-width: 700px) {
+    .hello-tamaraws .container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hello-tamaraws .text-block,
+    .hello-tamaraws .photos-row {
+      max-width: 100%;
+      flex: 1 1 100%;
+      justify-content: center;
+    }
+
+    .hello-tamaraws .photos-row {
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .hello-tamaraws .photo {
+      width: 45vw;
+      max-width: none;
+      max-height: none;
+    }
+
+    .hello-tamaraws .quote {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  }
+  .MarketingProduct {
+background: white;
+border: solid 2px black;
+border-radius: 8px;
+color :#000000;
+width:  600px;
+height: 200px;
+margin: 15px;
+}
+.description{
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-logo" aria-label="FEUR MORIS logo">
+    <!-- You can place the logo image here if you want -->
+  </div>
+</header>
+
+<nav aria-label="Main navigation">
+  <ul>
+    <li><a href="#home" tabindex="0">Home</a></li>
+    <li><a href="#articles" tabindex="0">Articles</a></li>
+    <li><a href="#Socialmedia" tabindex="0">Social Media</a></li>
+    <li><a href="#contact" tabindex="0">Contact</a></li>
+  </ul>
+</nav>
+
+<main>
+  <!-- Hello Tamaraws Section inserted below navigation -->
+  <section section id = home class="hello-tamaraws" aria-label="Hello Tamaraws introduction section">
+    <div class="container">
+      <div class="text-block">
+        <h2>Hello, Tamaraws!</h2>
+        <p class="intro">
+          FEURmoris is a student-driven magazine of FEU Roosevelt, celebrating the Tamaraw spirit through stories of creativity, unity, and growth.
+        </p>
+      </div>
+
+      <div class="photos-row">
+        <div class="photo">
+          <img src="top photo.png" alt="Group of students smiling" loading="lazy" />
+        </div>
+
+        <div class="photo">
+          <img src="bottom photo.png" alt="Students in classroom" loading="lazy" />
+        </div>
+      </div>
+
+      <p class="quote">
+        This magazine isn’t just about words and images, it’s about us, our growth, and the spirit that unites us as Tamaraws.
+      </p>
+
+      <div class="filmstrip" aria-hidden="true">
+        <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" tabindex="-1" style="padding: 4rem 2rem; background: transparent; color: inherit;"> 
+    <h2>Marketing Strategy</h2>
+    <div class="description">
+      <p class="MarketingProduct">Before the pandemic, marketing thrived in the energy of face-to-face events, mall activations, and personal connections. Then 2020 arrived — and everything stopped. But while the world went silent, marketers didn’t. They adapted, innovated, and turned screens into stages.
+
+From livestreams to hashtags, marketing found a new way to connect — one built on resilience, creativity, and community. Just like the Tamaraws, who turned their struggles into strength, their isolation into innovation.
+
+This is more than a story about marketing’s evolution — it’s about how the Tamaraw spirit rose above uncertainty, redefining what it means to adapt, inspire, and create in a new era.</p>
+    </div>
+    
+  </section>
+
+  <section id="Socialmedia" style="padding: 2rem; text-align: center;">
+  <h3 style="color:#d4af37; font-family: 'Poppins', sans-serif;">Follow Us</h3>
+  <a href="HTTPS://WWW.TIKTOK.COM/@FEURMORIS?IS_FROM_WEBAPP=1&" target="_blank" rel="noopener noreferrer" style="margin: 0 15px;">
+    <img src="tiktok.jpg" alt="TikTok" style="height: 40px;"/>
+  </a>
+  <a href="HTTPS://WWW.FACEBOOK.COM/PROFILE.PHP?ID" target="_blank" rel="noopener noreferrer" style="margin: 0 15px;">
+    <img src="fb.png" alt="Facebook" style="height: 40px;"/>
+  </a>
+  <a href="HTTPS://WWW.INSTAGRAM.COM/FEURMORIS/?IGSH" target="_blank" rel="noopener noreferrer" style="margin: 0 15px;">
+    <img src="ig.png" alt="Instagram" style="height: 40px;"/>
+  </a>
+</section>
+
+<section id="contact" tabindex="-1" style="
+  max-width: 600px; 
+  margin: 4rem auto; 
+  padding: 2.5rem 2rem; 
+  background: #121212cc; /* semi-transparent black for depth */
+  border-radius: 12px; 
+  color: #d4af37; /* gold accent color */
+  font-family: 'Poppins', sans-serif;">
+
+  <h2 style="font-family: 'Shadows Into Light', cursive; font-size: 2.8rem; margin-bottom: 1rem;">
+    Contact Us
+  </h2>
+
+  <p style="font-size: 1.2rem; line-height: 1.6;">
+    <strong>Email:</strong> 
+    <a href="mailto:feurmoris.magazine@gmail.com" style="color: #d4af37; text-decoration: underline;">
+      feurmoris.magazine@gmail.com
+    </a>
+  </p>
+  <p style="font-size: 1.2rem; line-height: 1.6;">
+    <strong>Department:</strong> FEU Roosevelt – BSBA Marketing Management Department
+  </p>
+  <p style="font-size: 1.2rem; line-height: 1.6;">
+    <strong>Location:</strong> Cainta, Rizal, Philippines
+  </p>
+</section>
+
+</main>
+
+</body>
+</html>
